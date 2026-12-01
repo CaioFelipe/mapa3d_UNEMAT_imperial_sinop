@@ -39,30 +39,30 @@ export const CATEGORY_LABELS: Record<string, string> = {
   apoio: 'Biblioteca & Apoio',
 };
 
-// Paleta oficial por bloco e setor do Campus Imperial
+// Paleta oficial por bloco e setor do Campus Imperial (sem tons de rosa ou roxo)
 const COLORS = {
   banheiro: '#eab308', // Amarelo Ouro
   estacionamento: '#475569', // Cinza Ardósia Escuro
-  laboratorio: '#b45309', // Terracota / Âmbar Escuro (Bloco R)
-  centralRP: '#d97706', // Âmbar (Bloco Central R/P)
-  salaP: '#f59e0b', // Dourado (Bloco P)
+  laboratorio: '#9a3412', // Marrom Terracota (Bloco R)
+  centralRP: '#c2410c', // Laranja Terracota (Bloco Central R/P)
+  salaP: '#d97706', // Âmbar (Bloco P)
   miniAuditorio: '#f97316', // Laranja
   auditorioPrincipal: '#ea580c', // Laranja Queimado
   adminL: '#22c55e', // Verde Esmeralda (Bloco L)
   salaF: '#3b82f6', // Azul Royal (Bloco F)
-  salaH: '#0ea5e9', // Azul Ciano (Bloco H)
-  salaE: '#6366f1', // Índigo (Bloco E)
-  salaB: '#8b5cf6', // Violeta (Bloco B)
-  salaI: '#06b6d4', // Turquesa (Bloco I)
-  salaC: '#14b8a6', // Verde-azulado (Bloco C)
-  salaNorte: '#ec4899', // Rosa (Bloco Norte)
-  salaN: '#a855f7', // Roxo (Bloco N)
-  salaO: '#d946ef', // Fúcsia (Bloco O)
+  salaH: '#0ea5e9', // Azul Céu (Bloco H)
+  salaE: '#1d4ed8', // Azul Cobalto (Bloco E)
+  salaB: '#0369a1', // Azul Petróleo (Bloco B)
+  salaI: '#06b6d4', // Ciano (Bloco I)
+  salaC: '#14b8a6', // Verde-azulado / Teal (Bloco C)
+  salaNorte: '#10b981', // Verde Menta (Bloco Norte)
+  salaN: '#84cc16', // Verde Lima (Bloco N)
+  salaO: '#65a30d', // Verde Oliva (Bloco O)
   salaExterna: '#2dd4bf', // Água-marinha
   biblioteca: '#0284c7', // Azul Profundo
-  cantina: '#ef4444', // Vermelho
-  refeitorio: '#fb7185', // Rosa Coral
-  convivencia: '#7c3aed', // Roxo Claro
+  cantina: '#dc2626', // Vermelho
+  refeitorio: '#fb923c', // Laranja Suave
+  convivencia: '#0d9488', // Teal Profundo
   esporte: '#16a34a', // Verde Campo
   apoio: '#64748b', // Ardósia
 };
