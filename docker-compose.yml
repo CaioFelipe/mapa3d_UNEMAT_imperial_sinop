@@ -1,0 +1,20 @@
+# Compose de produção para rodar na VPS NOVA atrás do Traefik + Cloudflare Tunnel
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: geek-friends-mapa-3d
+    restart: unless-stopped
+    networks:
+      - easypanel
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=easypanel"
+      - "traefik.http.routers.geek-mapa.rule=Host(`geek.cfglautomation.com`)"
+      - "traefik.http.routers.geek-mapa.entrypoints=http"
+      - "traefik.http.services.geek-mapa.loadbalancer.server.port=80"
+
+networks:
+  easypanel:
+    external: true

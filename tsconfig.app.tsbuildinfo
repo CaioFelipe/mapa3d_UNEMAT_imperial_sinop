@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/campusmap3d.tsx","./src/components/guidedtutorial.tsx","./src/components/qrgeneratorpage.tsx","./src/data/campusdata.ts","./src/types/map.ts","./src/utils/pathfinding.ts"],"version":"5.8.3"}

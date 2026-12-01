@@ -1,0 +1,2 @@
+/* Garante fallback de rotas SPA (/qr) se hospedado em Cloudflare Pages/Netlify */
+/* /index.html 200
